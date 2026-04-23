@@ -1,0 +1,14 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Output datasets / local runs
+out*.jsonl
+*.jsonl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
